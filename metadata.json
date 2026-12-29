@@ -1,0 +1,6 @@
+{
+  "name": "Sri Covering Jewelry",
+  "description": "Mobile-first dark and gold inventory, catalog, photo upload, and order management web app powered by Google Sheets and Google Drive for Sri Covering Jewelry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
